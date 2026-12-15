@@ -1,5 +1,5 @@
-# Image du backend mock Shaka Surf — Node 20 minimal.
-FROM node:20-alpine
+# Image du backend mock Shaka Surf — Node 24 LTS minimal.
+FROM node:24-alpine
 
 WORKDIR /app
 
